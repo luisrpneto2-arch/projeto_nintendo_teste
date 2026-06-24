@@ -58,7 +58,7 @@ body {
 .banner {
     min-height: 100vh;
     background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
-        url("/Banner.jpg");
+        url("https://www.nintendo.com/eu/media/images/10_share_images/portals_3/2x1_SuperMarioHub_image1600w.jpg");
     background-size: cover;
     background-position: center;
     display: flex;
