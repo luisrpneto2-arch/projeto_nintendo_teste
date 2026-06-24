@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!--MENU-->
+    <nav class="menu">
+        <div class="logo">🍄 Super Mario</div>
+
+
+        <div class="links">
+            <a href="#inicio">Início</a>
+            <a href="#cardapio">Jogos</a>
+            <a href="#promocoes">Promoções</a>
+            <a href="#diferenciais">Diferenciais</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#contato">Contato</a>
+        </div>
+    </nav>
+
+
+    <!--BANNER-->
+    <section id="inicio" class="banner">
+        <div class="banner-conteudo">
+            <h1>O Melhor Jogo do Mundo</h1>
+            <p>
+                Jogue com o encanador em aventuras 3D, 2D e em coletanias classicas.
+
+            </p>
+
+
+            <a href="#cardapio" class="btn">Ver Jogos</a>
+        </div>
+    </section>
+
+
+    <!--CARDÁPIO-->
+    <section id="cardapio" class="cardapio">
+
+
+        <h2>Nossos Jogos</h2>
+
+
+        <div class="cards">
+
+
+            <div class="card">
+                <img src="/Marioodssey.avif" alt="X-Burger">
+
+
+                <h3>Super Mario Odssey</h3>
+
+
+                <p>
+                    Aventura 3D de mundo aberto.
+                </p>
+
+
+                <span>R$ 349,99</span>
+                <button onclick="adicionarPedido('X-burger',349.99)">
+                    Adicionar ao Pedido
+                </button>
+
+            </div>
+
+
+
+            <div class="cards">
+
+
+                <div class="card">
+                    <img src="/Mariowonder.jpg" alt="X-Bacon">
+
+
+                    <h3>Super Mario Wonder</h3>
+
+
+                    <p>
+                        Jogo estilo 3D com estilo dos marios classicos.
+                    </p>
+
+
+                    <span>R$ 349,99</span>
+                    <button onclick="adicionarPedido('X-Bacon', 349.99)">
+                        Adcionar ao Pedido
+                    </button>
+                </div>
+            </div>
+
+
+
+
+            <div class="card">
+                <img src="/Smashbros.avif" alt="Duplo Burger">
+
+
+                <h3>Super Smash Bross</h3>
+
+
+                <p>Jogo de luta etilo 3d com personagens do universo nintendo e outras franquias.
+                </p>
+
+
+
+
+                <span>R$ 249,90</span>
+                    <button onclick="adicionarPedido('Duplo Grill', 249.90)">
+                        Adcionar ao Pedido
+                    </button>
+            </div>
+        </div>
+    </section>
+
+    <!--CARRINHO-->
+    <section class="carrinho">
+        <h2>Meu Pedido</h2>
+
+        <ul id="lista-pedido"></ul>
+
+
+        <p class="total">
+            Total: R$ <span id="total">0,00</span>
+        </p>
+
+
+        <button onclick="finalizarPedido()">
+            Finalizar Pedido
+        </button>
+    </section>
+
+
+    <script src="script.js"></script>
+
+
+    <!--PROMOÇÕES-->
+    <section id="promocoes" class="promocoes">
+
+
+        <h2>Promoção da Semana</h2>
+
+
+        <div class="promo-box">
+            <h3>Colete os 3</h3>
+
+
+            <p>
+                Mario Odssey + Mario Wonder + Smash Bross
+            </p>
+
+
+            <h1>R$ 1249,99</h1>
+        </div>
+    </section>
+
+    <!--DIFERENCIAIS-->
+        <section id="diferenciais" class="diferenciais">
+            <h2>Porque Escolher Nintendo</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>🧑‍🔧 Mario</h3>
+                    <p>
+                        Viva Aventuras de plataforma 3D.
+                    </p>
+                </div>
+        </section>
+   
+    <!--GALERIA-->
+        <section id="galeria" class="galeria">
+
+            <h2>Galeria</h2>
+
+            <div class="fotos">
+                <img src="/galeria1.avif">
+                <img src="/galeria2.avif">
+                <img src="/galeria3.jpeg">
+            </div>
+        </section>
+
+
+
+    <!--SOBRE-->
+    <section id="sobre" class="sobre">
+
+
+        <h2>Sobre a Nintendo</h2>
+
+
+        <p>
+            A Nintendo Co., Ltd. é uma gigante japonesa do entretenimento e uma das empresas de videogames mais influentes do mundo. 
+            Fundada em 1889 como fabricante de cartas de baralho, a companhia de Kyoto reinventou-se nos anos 80, tornando-se um pilar da cultura pop global através de franquias icônicas como Mario, Zelda e Pokémon
+        </p>
+
+    </section>
+
+
+    <!--AVALIAÇÕES-->
+    <section class="avaliacoes">
+
+
+        <h2>O que nossos clientes dizem</h2>
+
+
+        <div class="depoimentos">
+
+            <div class="depoimento">
+                ⭐⭐⭐⭐⭐
+                <p>
+                    "Melhor Jogo que eu já joguei!!"
+                </p>
+            </div>
+
+            <div class="depoimento">
+                ⭐⭐⭐⭐⭐
+                <p>
+                    "Ótimo jogo e exelente atendimento ao cliente."
+                </p>
+            </div>
+
+
+            <div class="depoimento">
+                ⭐⭐⭐
+                <p>
+                    "O jogo é bom mais podia ser barato."
+                </p>
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- CONTATO -->
+
+    <section id="contato" class="contato">
+
+        <h2>Entre em Contato</h2>
+
+        <form>
+
+            <input type="text" placeholder="Seu nome" required>
+
+            <input type="email" placeholder="E-mail" required>
+
+            <textarea rows="5" placeholder="Sua mensagem">
+        </textarea>
+
+            <button type="submit">
+                Enviar
+            </button>
+        </form>
+    </section>
+
+
+
+    <!--RODAPÉ-->
+
+    <footer>
+        <h3>🍄 Super Mario</h3>
+
+        <p>
+            📍 Rua das Delícias, 123 - São Paulo - BRASIL
+        </p>
+
+        <p>
+            📞 (11) 99999-9999
+        </p>
+
+        <p>
+            ⏰ Terça a Domingo - 18h às 23h
+        </p>
+        <p>
+            © 2026 - Todos os direitos reservados
+        </p>
+
+    </footer>
+
+    <!--BOTÃO WHATSAPP-->
+
+    <a href="https://wa.me/5511999999999" class="whatsapp" target="_blank">
+
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+</body>
+
+</html>
